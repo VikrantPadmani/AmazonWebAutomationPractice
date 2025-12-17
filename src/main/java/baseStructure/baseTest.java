@@ -27,6 +27,7 @@ public class baseTest {
         FileInputStream fis = new FileInputStream(
                 System.getProperty("user.dir") + "/src/main/java/config/config.properties");
         prop.load(fis);
+        //prop.load();
 
         String browserName = System.getProperty("browser") != null ? System.getProperty("browser")
                 : prop.getProperty("browser");
